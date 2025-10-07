@@ -15,7 +15,7 @@ const stepsPerm = ({ n, memo= {} }: StepsPermTypes): number => {
 }
 
 // Memoized way O(n)
-const memoizedStepsPerm = ({ n, memo= {} }: StepsPermTypes): number => {
+const memoizedStepsPerm = ({ n, memo = {} }: StepsPermTypes): number => {
   if(n in memo) return memo[n] as number
   if(n === 1) return 1
   if(n === 2) return 2
@@ -25,7 +25,8 @@ const memoizedStepsPerm = ({ n, memo= {} }: StepsPermTypes): number => {
 
 // max steps at the time 3
 // Memoized Way O(n)
-const memoized3StepsPerm = ({ n, memo= {} }: StepsPermTypes): number => {
+const memoized3StepsPerm = ({ n, memo = {} }: StepsPermTypes): number => {
+  console.log('memo--->', memo)
   if(n in memo) return memo[n] as number
   if(n === 1) return 1
   if(n === 2) return 2
