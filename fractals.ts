@@ -4,3 +4,6 @@ function fractals( n:number ): number{
 
   return fractals((n - 1)) + (n - 1) * 4
 }
+
+
+console.log(fractals(3))
