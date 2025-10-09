@@ -31,4 +31,5 @@ const memoizedCanSum = (targetSum: number, numbers: number[], memo: Record<numbe
 
 
 // console.log(canSum(61, [2,3,4,6,8,10]))
-console.log(memoizedCanSum(61, [2,3,4,6,8,10,12,14,16,18]))
+// console.log(memoizedCanSum(61, [2,3,4,6,8,10,12,14,16,18]))
+console.log(memoizedCanSum(8, [7,2,5]))
