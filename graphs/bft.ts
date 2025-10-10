@@ -28,10 +28,11 @@ const bft = (graph: Graph, source: string) => {
 
 const recursiveBFT = (graph: Graph, source: string) => {
   console.log('Current node of recursive dft:', source)
-  for (const neighbor of graph[source] ?? []) {
+  for (let neighbor of graph[source] ?? []) {
     recursiveBFT(graph, neighbor)
     
   }
 }
 
 bft(graphSource, 'a')
+recursiveBFT(graphSource, 'f')
