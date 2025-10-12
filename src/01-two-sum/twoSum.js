@@ -29,11 +29,12 @@ const basicTwoSum = (arr, target) => {
 // [1,3,7,9,2]
 const optimizedTwoSum = (arr, target) => {
   const map = new Map()
-  for (let i = 0; i < arr.length; i++) {
+  for (let i = 0; i < arr.length; i++) { //2 -> 1
     const complement = target - arr[i] // 10 -> 8 -> 4 -> 2 -> 9
+    // 2:0, 1:1,  
     map.set(complement, i) // guarda memoria -> {10: 0} -> {10: 0, 8: 1} -> {10: 0, 8: 1, 4: 2} ->...
-    const mapProperty = map.get(arr[i]) ?? null // {10: 0, 8: 1, 4: 2, 2: 3, 9: 4}
-    if(mapProperty){ 
+    const mapProperty = map.get(arr[i])  // {10: 0, 8: 1, 4: 2, 2: 3, 9: 4}
+    if(mapProperty >=0){ 
       return [mapProperty, i]
     }
   }
@@ -41,4 +42,12 @@ const optimizedTwoSum = (arr, target) => {
 }
 
 console.log(basicTwoSum([1,3,7,9,2], 11))
+console.log(basicTwoSum([1, 2, 11], 3))
+
+console.log(optimizedTwoSum([1, 2, 11], 3))
 console.log(optimizedTwoSum([1,3,7,9,2], 11))
+
+module.exports = {
+  basicTwoSum,
+  optimizedTwoSum
+}
